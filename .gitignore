@@ -1,0 +1,10 @@
+*.DS_Store
+.snakemake/
+*__pycache__
+*.vscode
+*.ipynb_checkpoints
+tmp/
+*.env
+.venv
+*.pyc
+_test/
